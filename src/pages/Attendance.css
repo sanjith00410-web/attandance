@@ -1,0 +1,134 @@
+.attendance-page {
+  min-height: 100vh;
+  background: #123154;
+}
+
+.attendance-container {
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+}
+
+.attendance-card {
+  background: white;
+  border-radius: 20px;
+  padding: 3rem;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.attendance-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.attendance-header h1 {
+  color: #265892;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.attendance-header p {
+  color: #265892;
+  font-size: 1rem;
+}
+
+.date-picker {
+  margin-bottom: 2rem;
+}
+
+.date-picker label {
+  display: block;
+  color: #2F4156;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.date-picker input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #123154;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.date-picker input:focus {
+  outline: none;
+  border-color: #C0D6DF;
+}
+
+.attendance-options {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.present-btn, .absent-btn {
+  flex: 1;
+  padding: 1rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.present-btn {
+  background: #8cbe02;
+  color: white;
+}
+
+.present-btn:hover {
+  background: #7FA311;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(95,124,13,0.3);
+}
+
+.absent-btn {
+  background: #e44444;
+  color: white;
+}
+
+.absent-btn:hover {
+  background: #E0B88A;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(205,158,109,0.3);
+}
+
+.attendance-marked {
+  text-align: center;
+}
+
+.status-badge {
+  padding: 1rem;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.status-badge.present {
+  background: #e8f5e9;
+  color: #8cbe02;
+}
+
+.status-badge.absent {
+  background: #ffebee;
+  color: #CD9E6D;
+}
+
+.info-text {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.loading-spinner {
+  text-align: center;
+  margin-top: 1rem;
+  color: #8cbe02;
+}

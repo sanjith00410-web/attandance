@@ -1,0 +1,101 @@
+.login-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #123154 40%, #567C8D 100%, #92a7af 30%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.login-card {
+  background: white;
+  border-radius: 20px;
+  padding: 3rem;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  animation: slideUp 0.5s ease;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.logo-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-logo {
+  width: 200px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+.logo-section h1 {
+  color: #2F4156;
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.logo-section p {
+  color: #0355b3;
+  font-size: 1rem;
+}
+
+.google-login-btn {
+  width: 100%;
+  padding: 1rem;
+  background: white;
+  border: 2px solid #567C8D;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #2F4156;
+  transition: all 0.3s ease;
+}
+
+.google-login-btn:hover {
+  background: #C0D6DF;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(95,124,13,0.3);
+}
+
+.google-login-btn img {
+  width: 24px;
+  height: 24px;
+}
+
+.google-login-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background: #fee;
+  color: #c33;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.login-footer {
+  margin-top: 2rem;
+  text-align: center;
+  color: #e44444;
+  font-size: 0.85rem;
+}
