@@ -13,23 +13,23 @@ const Attendance = () => {
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
+    const checkTodayAttendance = async () => {
+      if (!currentUser) return;
+      
+      const attendanceRef = doc(db, 'attendance', `${currentUser.email}_${date}`);
+      const docSnap = await getDoc(attendanceRef);
+      
+      if (docSnap.exists()) {
+        setMarked(true);
+        setStatus(docSnap.data().status);
+      } else {
+        setMarked(false);
+        setStatus('');
+      }
+    };
+
     checkTodayAttendance();
   }, [currentUser, date]);
-
-  const checkTodayAttendance = async () => {
-    if (!currentUser) return;
-    
-    const attendanceRef = doc(db, 'attendance', `${currentUser.email}_${date}`);
-    const docSnap = await getDoc(attendanceRef);
-    
-    if (docSnap.exists()) {
-      setMarked(true);
-      setStatus(docSnap.data().status);
-    } else {
-      setMarked(false);
-      setStatus('');
-    }
-  };
 
   const markAttendance = async (attendanceStatus) => {
     if (!currentUser || marked) return;
