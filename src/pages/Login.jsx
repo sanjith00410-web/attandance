@@ -14,6 +14,7 @@ const Login = () => {
     setLoading(true);
     setError('');
     try {
+      googleProvider.setCustomParameters({ prompt: 'select_account' });
       const result = await signInWithPopup(auth, googleProvider);
       const user = result.user;
       
@@ -30,8 +31,9 @@ const Login = () => {
       
       navigate(role === 'admin' ? '/dashboard' : '/attendance');
     } catch (err) {
-      setError('Failed to sign in. Please try again.');
-      console.error(err);
+      const message = err?.code ? `${err.code}: ${err.message}` : 'Failed to sign in. Please try again.';
+      setError(message);
+      console.error('Google sign-in error:', err);
     } finally {
       setLoading(false);
     }
